@@ -42,3 +42,5 @@ The threat modeling process may take some time to complete. This is due to the t
 
 - The entire design document is processed and converted into a format optimized for Large Language Model (LLM) analysis.
 - For each identified threat, a dedicated research process is triggered to generate tailored mitigation strategies.
+
+To learn more about the processing, go checkout the Core Concept page 
