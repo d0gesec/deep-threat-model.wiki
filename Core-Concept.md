@@ -1,0 +1,7 @@
+# What is the Problem?
+Threat modeling is a vital part of building secure systems, but it’s no walk in the park. It’s a process that blends creativity with precision, requiring threat modelers to juggle multiple skills at once. Here’s what makes it so challenging:
+
+- Understanding Complex Designs: Threat modelers need to dig into design documents—think diagrams, technical descriptions, and assumptions—and interpret them accurately. Missing a detail could mean overlooking a critical vulnerability.
+- Applying Security Know-How: It’s not enough to understand the design; you also need deep knowledge of security principles. For example, spotting threats across categories like STRIDE (Spoofing, Tampering, Repudiation, Information Disclosure, Denial of Service, Elevation of Privilege) takes expertise.
+- Balancing Logic and Creativity: Identifying potential threats isn’t a straightforward checklist—it’s a brain-intensive exercise. You have to think logically about how a system works while creatively imagining where attackers might strike.
+This combination makes threat modeling both mentally exhausting and time-consuming, especially for large or intricate systems. Plus, it often requires a level of skill that not every team has on hand, leaving many struggling to keep up.
