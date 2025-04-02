@@ -1,5 +1,5 @@
-## Quick Start with Docker Compose
-To use DeepThreatModel, you’ll need API keys for OpenAI and Google Custom Search Engine (CSE). Below are instructions on how to obtain them, followed by steps to set up the project using Docker Compose.
+# Quick Start with Docker Compose
+To use Deep-ThreatModel, you’ll need API keys for OpenAI and Google Custom Search Engine (CSE). Below are instructions on how to obtain them, followed by steps to set up the project using Docker Compose.
 
 ### Retrieving API Keys
 1. OpenAI API Key:
@@ -24,3 +24,21 @@ To use DeepThreatModel, you’ll need API keys for OpenAI and Google Custom Sear
     ```
 3. Build and Start the Containers `docker compose up -d`
 4. Access at `http://localhost:5173`
+
+# Run the Threat Modeling
+Starting the threat modeling process is simple and straightforward. Follow these steps to ensure a smooth experience:
+
+1. Prepare Your Design Document
+Before you begin, make sure your design document is ready with the following:
+   - Flow Diagrams: These must be created in Mermaid format (note: image processing is not currently supported).
+   - Textual Descriptions: Include detailed explanations, assumptions, and any relevant details about your system’s architecture.
+2. Initiate the Modeling
+Locate the `Start Modeling` button on the right side of the navigation bar and click it to begin the process.
+3. View Results
+The modeling results will stream in real-time to the Findings Panel at the bottom of the page.
+
+### Note on Processing Time
+The threat modeling process may take some time to complete. This is due to the thorough analysis performed:
+
+- The entire design document is processed and converted into a format optimized for Large Language Model (LLM) analysis.
+- For each identified threat, a dedicated research process is triggered to generate tailored mitigation strategies.
