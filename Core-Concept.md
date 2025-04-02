@@ -80,3 +80,5 @@ graph TD
         clientReceive["Receive data"]
     end
 ```
+
+This setup makes Deep-TM a game-changer for threat modeling. It’s built with the open-source spirit in mind, free to use, easy to tweak, and designed to help teams everywhere secure their systems without the headache. What do you think? Ready to give it a spin or tweak any part of this page? Let me know!
